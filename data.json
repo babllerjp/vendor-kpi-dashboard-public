@@ -1,0 +1,100 @@
+[
+  {
+    "vendor_site": "IntouchCX Inc. - Guatemala",
+    "week_beginning": "2025-09-14",
+    "adherence": 86.64,
+    "qa": 93.32,
+    "qa_survey_count": 923,
+    "csat": 85.92,
+    "cph": 5.11,
+    "cases_count": null,
+    "csat_survey_count": 3782
+  },
+  {
+    "vendor_site": "IntouchCX Inc. - Philippines",
+    "week_beginning": "2025-09-14",
+    "adherence": 92.31,
+    "qa": 90.95,
+    "qa_survey_count": 434,
+    "csat": 88.7,
+    "cph": 4.25,
+    "cases_count": null,
+    "csat_survey_count": 1005
+  },
+  {
+    "vendor_site": "Foundever Operating Corporation - New Zealand",
+    "week_beginning": "2025-09-14",
+    "adherence": 91.76,
+    "qa": 97.2,
+    "qa_survey_count": 5,
+    "csat": 94.44,
+    "cph": 4.08,
+    "cases_count": null,
+    "csat_survey_count": 18
+  },
+  {
+    "vendor_site": "Foundever Operating Corporation - Australia",
+    "week_beginning": "2025-09-14",
+    "adherence": 91.17,
+    "qa": 85.46,
+    "qa_survey_count": 24,
+    "csat": 92.41,
+    "cph": 4.05,
+    "cases_count": null,
+    "csat_survey_count": 82
+  },
+  {
+    "vendor_site": "Webhelp USA LLC - Philippines",
+    "week_beginning": "2025-09-14",
+    "adherence": 95.26,
+    "qa": 91.3,
+    "qa_survey_count": 458,
+    "csat": 91.47,
+    "cph": 3.71,
+    "cases_count": null,
+    "csat_survey_count": 987
+  },
+  {
+    "vendor_site": "TaskUs - Taiwan",
+    "week_beginning": "2025-09-14",
+    "adherence": 93.13,
+    "qa": 89.41,
+    "qa_survey_count": 44,
+    "csat": 84.95,
+    "cph": 3.24,
+    "cases_count": null,
+    "csat_survey_count": 110
+  },
+  {
+    "vendor_site": "Webhelp USA LLC - Japan",
+    "week_beginning": "2025-09-14",
+    "adherence": 92.48,
+    "qa": 73.33,
+    "qa_survey_count": 12,
+    "csat": 82.98,
+    "cph": 2.26,
+    "cases_count": null,
+    "csat_survey_count": 47
+  },
+  {
+    "vendor_site": "Foundever Operating Corporation - Poland",
+    "week_beginning": "2025-09-14",
+    "adherence": 83.71,
+    "qa": 93.57,
+    "qa_survey_count": 94,
+    "csat": 74.0,
+    "cph": 1.97,
+    "cases_count": null,
+    "csat_survey_count": 128
+  },
+  {
+    "vendor_site": "Concentrix - Portugal",
+    "week_beginning": "2025-09-14",
+    "adherence": 90.44,
+    "qa": 89.73,
+    "qa_survey_count": 71,
+    "csat": 80.47,
+    "csat_survey_count": 78,
+    "cph": 1.71
+  }
+]

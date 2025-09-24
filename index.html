@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vendor KPI Dashboard</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="header">
+    <h1>Vendor KPI Dashboard</h1>
+    <div class="controls">
+      <div class="week">Week Beginning: <span id="week-beginning">—</span></div>
+      <div class="tabs">
+        <button class="tab active" data-tab="focus">Focus Vendors</button>
+        <button class="tab" data-tab="all">All Sites</button>
+      </div>
+      <input id="search" type="search" placeholder="Search…" />
+    </div>
+  </header>
+
+  <div id="status" class="status">Loading…</div>
+
+  <main class="container">
+    <section class="kpis">
+      <div class="kpi"><div class="kpi-label">Avg Adherence</div><div id="kpi-adherence" class="kpi-value">—</div></div>
+      <div class="kpi"><div class="kpi-label">Avg QA</div><div id="kpi-qa" class="kpi-value">—</div></div>
+      <div class="kpi"><div class="kpi-label">Avg CSAT</div><div id="kpi-csat" class="kpi-value">—</div></div>
+      <div class="kpi"><div class="kpi-label">Avg CPH</div><div id="kpi-cph" class="kpi-value">—</div></div>
+    </section>
+
+    <div class="toolbar">
+      <label><input type="checkbox" id="safeMode" /> Safe mode (tables only)</label>
+    </div>
+
+    <section id="charts" class="charts"></section>
+
+    <section class="table-section">
+      <div class="table-actions">
+        <button id="downloadCsv">Download CSV</button>
+      </div>
+      <div class="table-wrapper">
+        <table id="dataTable">
+          <thead>
+            <tr id="tableHeadRow"></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">Static dashboard deployed on Blockcell. Data files: data/data.json (Focus Vendors), data/all_sites.json (All Sites)</footer>
+
+  <script>window.addEventListener('error', e=>{ const s=document.getElementById('status'); if(s){ s.textContent = 'Error: '+ e.message; s.classList.add('error'); }});</script>
+  <script src="./app.js"></script>
+  <noscript><div style="color:#fff;padding:10px">This dashboard requires JavaScript.</div></noscript>
+<section id="site-summary" class="card">
+  <h2>Site KPI Summary — Week beginning 2025-09-14</h2>
+  <div class="table-wrapper">
+    <table class="summary">
+      <thead>
+        <tr>
+          <th>Site</th>
+          <th>Adherence</th>
+          <th>QA Overall (Phone / Msg / Email)</th>
+          <th>CSAT (Phone / Msg / Email)</th>
+          <th>CPH</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>InTouch Manila (Philippines)</td>
+          <td>92.31%</td>
+          <td>90.95 (87.82 / 96.70 / 94.21)</td>
+          <td>88.70 / 97.30 / 40.00</td>
+          <td>4.25</td>
+        </tr>
+        <tr>
+          <td>Intouch Guatemala</td>
+          <td>86.64%</td>
+          <td>93.32 (91.63 / 96.73 / 97.43)</td>
+          <td>85.92 / 91.77 / 45.12</td>
+          <td>5.11</td>
+        </tr>
+        <tr>
+          <td>Concentrix Cebu</td>
+          <td>—</td>
+          <td>—</td>
+          <td>—</td>
+          <td>—</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="meta">Source: data/all_sites.json (last updated for week beginning 2025-09-14). Cebu metrics not present in current feed; action plan reflects qualitative priorities and will be updated once metrics are available.</p>
+</section>
+
+<section id="strategic-action-plan" class="card">
+  <h2>Strategic Action Plan — September 2025</h2>
+  <p class="meta">Based on KPIs for week beginning 2025-09-14 and recent WBRs.</p>
+
+  <h3>Concentrix Cebu</h3>
+  <ul>
+    <li><strong>ECOM Voice:</strong> Enforce 3–1–30 holds, weekly calibrations, real-time coaching.</li>
+    <li><strong>Policy:</strong> Daily alerts + P1/no-hinting refreshers; 0 repeat P0/P1 in 2 weeks.</li>
+    <li><strong>Case Mgmt:</strong> Macro checklist + required snippets; markdowns −30% in 4 weeks.</li>
+    <li><strong>Messaging:</strong> DSAT scrubs, transcript reviews, readable structure + empathy.</li>
+    <li><strong>ADH:</strong> Monday plan, coding sweeps, NICE utilization checks.</li>
+  </ul>
+
+  <h3>InTouch Manila</h3>
+  <ul>
+    <li><strong>Voice (GQ/AU):</strong> Daily micro-sessions on verification/holds; live listening; wave PIPs.</li>
+    <li><strong>Messaging:</strong> 4‑min first response, drop‑chat guardrails, macro/readability audits.</li>
+    <li><strong>Email (GQ):</strong> EAR structure; avoid ping‑pong; visual audits; 10‑min AHT target.</li>
+    <li><strong>DSAT:</strong> Daily scrubs + exemplar library to reduce seller effort.</li>
+    <li><strong>ADH:</strong> Monday planning, “no plotted/coded, no pull‑out”, daily exception sweep.</li>
+  </ul>
+
+  <h3>InTouch Guatemala</h3>
+  <ul>
+    <li><strong>FCR/Transfers:</strong> Before‑transfer checklist + first‑call solve gate; publish avoidables.</li>
+    <li><strong>Case Mgmt:</strong> Complete notes + macro checklist; daily alerts; appeals tracking.</li>
+    <li><strong>Tenure:</strong> &lt;90d extra QA and drills; &gt;90d peer mentoring and leadership roles.</li>
+    <li><strong>Efficiency:</strong> ACW via templates + AI notes; variance monitoring and coaching.</li>
+  </ul>
+
+  <h4>Targets (next 4–8 weeks)</h4>
+  <ul>
+    <li>Case Mgmt markdowns −25% to −30%.</li>
+    <li>Voice holds &gt;3 min &lt; 5%; eliminate &gt;1 min silence.</li>
+    <li>Transfers ≤17% in 4 weeks; ≤15% in 8 weeks; FCR +3–5 pts.</li>
+    <li>Zero repeat P0/P1 for coached agents for 2 consecutive weeks.</li>
+    <li>Messaging DSAT (macro/readability) −25%.</li>
+  </ul>
+</section>
+
+
+  <section id="history" class="history-section">
+    <h2>History</h2>
+    <div class="history-quick-links"></div>
+    <div id="history-list">Loading…</div>
+  </section>
+</body>
+</html>
